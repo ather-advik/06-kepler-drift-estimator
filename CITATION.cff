@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "06-kepler-drift-estimator"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software; review authorship before citation."
+abstract: "Estimate along-track drift from a small semimajor-axis error using first-order circular-orbit sensitivity."
