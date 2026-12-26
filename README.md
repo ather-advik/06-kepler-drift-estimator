@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m kepler_drift_estimator "{"a_m":7000000,"delta_a_m":10}"
+py -m kepler_drift_estimator '{"a_m":7000000,"delta_a_m":10}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
