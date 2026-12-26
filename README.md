@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 The implementation returns the sign of Δa. Since dn/da is negative, confirm this sign convention before interpreting the value as a physical mean-motion change. It also does not propagate an accumulated along-track phase difference. The model assumes a small perturbation and a circular two-body orbit, not a high-fidelity trajectory.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
